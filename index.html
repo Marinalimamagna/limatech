@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>Marina Lima — Desenvolvedora Web</title>
+  <meta name="description" content="Portfólio de Marina Lima — Desenvolvedora Web (Front-end e Back-end). Projetos, habilidades e contato." />
+
+  <!-- SMO / Open Graph -->
+  <meta property="og:title" content="Portfólio — Marina Lima" />
+  <meta property="og:site_name" content="Portfólio de Marina Lima" />
+  <meta property="og:description" content="Desenvolvedora Web. Veja meus projetos e entre em contato." />
+  <meta property="og:url" content="https://marinalimamagna.github.io/meu-portfolio/" />
+  <meta property="og:image" content="./img/home-mobile-light-mode.jpg" />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <nav>
+    <a href="#home" class="brand sr-only">Marina Lima</a>
+
+    <ul class="navlist">
+      <li><a href="#home"  name="nav-a" class="active">Início</a></li>
+      <li><a href="#about" name="nav-a">Sobre</a></li>
+      <li><a href="#skills" name="nav-a">Habilidades</a></li>
+      <li><a href="#projects" name="nav-a">Projetos</a></li>
+      <li><a href="#contact" name="nav-a">Contato</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <ul class="social-network">
+        <li>
+          <div id="switch" aria-label="Trocar tema" title="Trocar tema">
+            <button aria-label="Botão do tema"></button>
+            <span aria-hidden="true"></span>
+          </div>
+        </li>
+        <li><a href="https://www.linkedin.com/in/marina-magna-de-lima-1326ba231/" target="_blank" rel="noopener" aria-label="LinkedIn"><figure id="fig1"></figure></a></li>
+        <li><a href="https://github.com/Marinalimamagna" target="_blank" rel="noopener" aria-label="GitHub"><figure id="fig2"></figure></a></li>
+      </ul>
+
+      <div class="bx bx-menu" id="menu-icon" aria-label="Abrir menu"></div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="home">
+      <div class="home-presentation">
+        <p class="my-name">meu nome é</p>
+        <h1 id="name">MARINA</h1>
+        <h1 id="last-name">LIMA</h1>
+        <h3><span class="tag-iam">sou</span> <b>Desenvolvedora Web</b> <span>| Front-end e Back-end</span></h3>
+
+        <div class="button">
+          <a href="#projects" class="project-button">Projetos</a>
+          <a href="#contact"  class="contact-button">Contato</a>
+        </div>
+      </div>
+
+      <!-- imagem do hero -->
+      <img class="home-mac" src="./img/mac.png" alt="Notebook aberto" />
+    </section>
+
+    <!-- SOBRE -->
+    <section class="about" id="about">
+      <div class="about-img">
+        <img src="./img/perfilcorreto (1).jpeg" alt="Foto de Marina Lima" />
+      </div>
+
+      <div class="about-text">
+        <h2><span>SOBRE</span> MIM</h2>
+        <p>
+          Sou <b>Marina Lima</b>, desenvolvedora web apaixonada por criar experiências digitais
+          bonitas, rápidas e acessíveis. Transformo necessidades em interfaces claras,
+          com foco em performance e usabilidade — do esboço ao deploy.
+        </p>
+        <p>
+          Acredito na tecnologia como meio de facilitar a vida das pessoas. Cada projeto é
+          uma oportunidade de aprender, inovar e entregar qualidade.
+        </p>
+
+        <a class="btn-cv" href="./assets/curriculo-front-end.pdf" download="CV - Marina Lima">Baixar CV</a>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="skills" id="skills">
+      <div class="line"></div>
+
+      <div class="tech">
+        <h2>TECNOLOGIAS</h2>
+        <div class="techs">
+          <div class="card"><img src="./img/html-icon.svg" alt="HTML" /><p>HTML</p></div>
+          <div class="card"><img src="./img/css-icon.svg"  alt="CSS"  /><p>CSS</p></div>
+          <div class="card"><img src="./img/js-icon.svg"   alt="JavaScript" /><p>JavaScript</p></div>
+          <div class="card"><img src="./img/react-js-icon.svg" alt="React.js" /><p>React.js</p></div>
+          <div class="card"><img src="./img/node-js-icon.svg"  alt="Node.js" /><p>Node.js</p></div>
+          <div class="card"><img src="./img/python-icon.svg"   alt="Python"  /><p>Python</p></div>
+          <div class="card"><img src="./img/sql-icon.svg"      alt="SQL"     /><p>SQL</p></div>
+          <div class="card"><img src="./img/git-icon.svg"      alt="Git"     /><p>Git</p></div>
+        </div>
+      </div>
+
+      <div class="line"></div>
+
+      <div class="tool">
+        <h2>FERRAMENTAS</h2>
+        <div class="tools">
+          <div class="card"><img src="./img/github-icon.svg" alt="GitHub" /><p>GitHub</p></div>
+          <div class="card"><img src="./img/vs-code-icon.svg" alt="VSCode" /><p>VSCode</p></div>
+          <div class="card"><img src="./img/figma-icon.svg" alt="Figma" /><p>Figma</p></div>
+          <div class="card"><img src="./img/notion-icon.svg" alt="Notion" /><p>Notion</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projects" class="projects">
+      <div class="line"></div>
+      <div class="main-text">
+        <h2>Meus <span>Projetos</span></h2>
+      </div>
+
+      <div class="portfolio-content">
+        <!-- 1 -->
+        <div class="row">
+          <img src="./img/pagina principal chale.png" alt="Chalé Monjolo" />
+          <div class="layer">
+            <h5>Chalé Monjolo</h5>
+            <p>Site institucional com design minimalista.</p>
+            <div class="site-github">
+              <a href="https://marinalimamagna.github.io/chaleslapinha/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i></a>
+              <a href="https://github.com/Marinalimamagna/chaleslapinha"  target="_blank" rel="noopener"><i class='bx bxl-github'></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="row">
+          <img src="./img/cronometro.png" alt="Relógio Digital" />
+          <div class="layer">
+            <h5>Relógio Digital</h5>
+            <p>HTML, CSS e JS — animações suaves.</p>
+            <div class="site-github">
+              <a href="https://marinalimamagna.github.io/Relogiodigital-/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i></a>
+              <a href="https://github.com/Marinalimamagna/relogio-digital-"  target="_blank" rel="noopener"><i class='bx bxl-github'></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="row">
+          <img src="./img/clima tempo.png" alt="Verificação de clima" />
+          <div class="layer">
+            <h5>Weather Check</h5>
+            <p>Aplicação para consulta do clima.</p>
+            <div class="site-github">
+              <a href="https://marinalimamagna.github.io/climaTempo/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i></a>
+              <a href="https://github.com/Marinalimamagna/climaTempo"  target="_blank" rel="noopener"><i class='bx bxl-github'></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="row">
+          <img src="./img/tela pedido .png" alt="Tela de pedidos" />
+          <div class="layer">
+            <h5>Tela de Pedidos</h5>
+            <p>Interface interativa para pedidos online.</p>
+            <div class="site-github">
+              <a href="https://marinalimamagna.github.io/Tela-pedidos/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i></a>
+              <a href="https://github.com/Marinalimamagna/Tela-pedidos"  target="_blank" rel="noopener"><i class='bx bxl-github'></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="row">
+          <img src="./img/limadecor.png" alt="Lima Decor" />
+          <div class="layer">
+            <h5>Lima Decor</h5>
+            <p>Loja de decoração — landing clean.</p>
+            <div class="site-github">
+              <a href="https://marinalimamagna.github.io/limasdecor/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i></a>
+              <a href="https://github.com/Marinalimamagna/limasdecor"  target="_blank" rel="noopener"><i class='bx bxl-github'></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="row">
+          <img src="./img/calculadora.png" alt="Calculadora" />
+          <div class="layer">
+            <h5>Calculadora</h5>
+            <p>Calculadora completa e responsiva.</p>
+            <div class="site-github">
+              <a href="https://marinalimamagna.github.io/caluladora-completa/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i></a>
+              <a href="https://github.com/Marinalimamagna/caluladora-completa"  target="_blank" rel="noopener"><i class='bx bxl-github'></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="row">
+          <img src="./img/desh.png" alt="Dashboard" />
+          <div class="layer">
+            <h5>Dashboard</h5>
+            <p>Cards, tabelas e filtros — dark UI.</p>
+            <div class="site-github">
+              <a href="https://marinalimamagna.github.io/deshoboardcompleto/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i></a>
+              <a href="https://github.com/Marinalimamagna/deshoboardcompleto"  target="_blank" rel="noopener"><i class='bx bxl-github'></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="row">
+          <img src="./img/lumina .png" alt="Lumina Joias" />
+          <div class="layer">
+            <h5>Lumina</h5>
+            <p>Landing fictícia para joalheria.</p>
+            <div class="site-github">
+              <a href="https://marinalimamagna.github.io/lumina-joias-/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i></a>
+              <a href="https://github.com/Marinalimamagna/lumina-joias-"  target="_blank" rel="noopener"><i class='bx bxl-github'></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9 -->
+        <div class="row">
+          <img src="./img/auroraaromas.png" alt="Aurora Aromas" />
+          <div class="layer">
+            <h5>Aurora Aromas</h5>
+            <p>Landing page para perfumaria.</p>
+            <div class="site-github">
+              <a href="https://marinalimamagna.github.io/landing-aurora/" target="_blank" rel="noopener"><i class='bx bx-link-external'></i></a>
+              <a href="https://github.com/Marinalimamagna/landing-aurora"  target="_blank" rel="noopener"><i class='bx bxl-github'></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contact" id="contact">
+      <div class="contact-text">
+        <div class="main-text">
+          <h2>Entre em <span>contato</span></h2>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <form action="https://formsubmit.co/justoahi2016@email.com" method="POST">
+          <input type="text"   name="name"  placeholder="Seu nome" required />
+          <input type="email"  name="email" placeholder="Seu melhor e-mail" required />
+          <input type="hidden" name="_captcha" value="false" />
+          <textarea name="text" cols="35" rows="10" placeholder="Como posso te ajudar?" required></textarea>
+          <input type="hidden" name="_next" value="https://silver-shortbread-4377d9.netlify.app/#contact" />
+          <br />
+          <input type="submit" value="Enviar" class="submit" />
+        </form>
+      </div>
+
+      <div class="contact-icons">
+        <a href="https://github.com/Marinalimamagna" target="_blank" rel="noopener"><i class='bx bxl-github'></i></a>
+        <a href="https://www.linkedin.com/in/marina-magna-de-lima-1326ba231/" target="_blank" rel="noopener"><i class='bx bxl-linkedin'></i></a>
+        <a href="https://www.instagram.com/marina_lima2025?utm_source=qr&igsh=cHd6dHVyNHB5emVq" target="_blank" rel="noopener"><i class='bx bxl-instagram-alt'></i></a>
+        <a href="mailto:justoahi2016@gmail.com"><i class='bx bxl-gmail'></i></a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <section class="end">
+    <div class="last-text">
+      <p>by Marina Lima <img src="./img/bussola.svg" alt="" /> Todos os direitos reservados.</p>
+    </div>
+    <div class="top"><a href="#home" aria-label="Voltar ao topo"><i class='bx bx-up-arrow-alt'></i></a></div>
+  </section>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
